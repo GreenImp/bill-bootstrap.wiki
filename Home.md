@@ -12,6 +12,6 @@ Before making any changes, please read the below sections:
 	* [JS](https://github.com/GreenImp/bill-bootstrap/wiki/JS)
 	* [Pre-compiling](https://github.com/GreenImp/bill-bootstrap/wiki/Pre-Compiling)
 * [Branches](https://github.com/GreenImp/bill-bootstrap/wiki/Branches)
-* [Coding Standards](https://github.com/GreenImp/bill-bootstrap/wiki/Coding Standards)
+* [Coding Standards](https://github.com/GreenImp/bill-bootstrap/wiki/Coding-Standards)
 * [Testing](https://github.com/GreenImp/bill-bootstrap/wiki/Testing)
 * [Making changes](https://github.com/GreenImp/bill-bootstrap/wiki/Making Changes)
