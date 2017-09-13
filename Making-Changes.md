@@ -42,7 +42,7 @@ Please read our [Coding Standards](https://github.com/GreenImp/bill-bootstrap/wi
 First, make sure that you've compiled the minimized versions of any CSS/JS (see [Pre-compiling](https://github.com/GreenImp/bill-bootstrap/wiki/Pre-Compiling)).
 
 Once you've made your changes and committed them, please ensure that your version is up-to-date (pull down any changes from the live `develop` branch and merge with yours).
-Then you can push up your changes, to your own 'fork' of Bill, and make a [Pull Request](https://github.com/GreenImp/bill-bootstrap/pull-request/new).
+Then you can push up your changes, to your own 'fork' of Bill, and make a [Pull Request](https://github.com/GreenImp/bill-bootstrap/compare).
 This will then allow us (or other developers) to view your changes, make any comments and/or approve them.
 
 Once approved, we will then merge your changes into the main repository.
