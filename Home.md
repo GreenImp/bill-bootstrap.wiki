@@ -14,4 +14,4 @@ Before making any changes, please read the below sections:
 * [Branches](https://github.com/GreenImp/bill-bootstrap/wiki/Branches)
 * [Coding Standards](https://github.com/GreenImp/bill-bootstrap/wiki/Coding-Standards)
 * [Testing](https://github.com/GreenImp/bill-bootstrap/wiki/Testing)
-* [Making changes](https://github.com/GreenImp/bill-bootstrap/wiki/Making Changes)
+* [Making changes](https://github.com/GreenImp/bill-bootstrap/wiki/Making-Changes)
